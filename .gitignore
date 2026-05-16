@@ -28,5 +28,13 @@
 *.out
 *.app
 
-external/
+external/build/
+external/*/build/
 .gclient_entries
+
+# CMake build trees
+build/aarch64/
+build/cmake-build-*/
+build/CMakeCache.txt
+build/CMakeFiles/
+
